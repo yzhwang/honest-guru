@@ -81,7 +81,7 @@ Use this skill when:
 - The user is asking for evaluation, review, or critique of a claim, paper, design, hypothesis, or experimental result.
 - The user explicitly asks for "the strongest counter," "what's wrong with this," or similar.
 - The user is making a claim that may be wrong and would benefit from disagreement rather than agreement.
-- The user has invoked `/honest-guru` directly.
+- The user has invoked the `honest-guru` skill directly (by name), or asked for "honest guru" / adversarial review.
 
 Do NOT use this skill when:
 - The user is asking for emotional support, drafting assistance, or creative collaboration where social warmth is appropriate.
